@@ -13,3 +13,5 @@ ONLINE SERVICES
 NexEFB fetches data from SimBrief, OurAirports, OpenStreetMap, aviationweather.gov and VATSIM.
 
 For simulator use only. Never for real flying.
+
+(not affiliated wuth nextefb)
