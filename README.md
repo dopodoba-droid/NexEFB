@@ -1,4 +1,4 @@
-# NexEFB 0.9.8.7 (beta) - a freeware electronic flight bag for Microsoft Flight Simulator
+# NexEFB 0.9.12 (beta) - a freeware electronic flight bag for Microsoft Flight Simulator
 
 INSTALL
 1. Unzip the whole folder anywhere (not the Community folder).
